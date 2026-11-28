@@ -275,6 +275,7 @@
 - [best-skills](https://github.com/xstongxue/best-skills) ![](https://img.shields.io/github/stars/xstongxue/best-skills?style=flat&color=yellow) - 通用高质量 Skills 合集.
 - [ruler](https://github.com/intellectronica/ruler) ![](https://img.shields.io/github/stars/intellectronica/ruler?style=flat&color=yellow) - Ruler — применяйте одни правила ко всем кодинг-агентам.
 - [Sunbeam](https://github.com/pomdtr/sunbeam) ![](https://img.shields.io/github/stars/pomdtr/sunbeam?style=flat&color=yellow) - Просмотр и поиск библиотек промптов с конвертацией в любой формат.
+- [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ![](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat&color=yellow) - Агентные навыки: сначала план, готовность после тестов и формальных проверок.
 
 ## AI-ассистенты
 
