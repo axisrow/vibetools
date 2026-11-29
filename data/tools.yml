@@ -2673,3 +2673,10 @@ tools:
     en: Run Claude Code, Gemini, Codex — or any coding agent — in a clean, isolated sandbox with s
     ru: Запуск Claude Code, Gemini, Codex и любого агента в чистой изолированной песочнице
     zh: 在干净隔离的沙箱中运行 Claude Code、Gemini、Codex 或任何编码代理
+- name: 100x-engineer-skill
+  url: https://github.com/DeadInternetStudios/100x-engineer-skill
+  category: agent-skills-prompts
+  description:
+    en: Plan-first agent skills that verify work with tests and formal checks
+    ru: 'Агентные навыки: сначала план, готовность после тестов и формальных проверок'
+    zh: 先计划的代理技能，用测试和形式化检查验证工作成果

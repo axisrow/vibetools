@@ -275,6 +275,7 @@ A list should be a **curation, not a collection**: every entry is hand-picked, h
 - [best-skills](https://github.com/xstongxue/best-skills) ![](https://img.shields.io/github/stars/xstongxue/best-skills?style=flat&color=yellow) - High-quality Skills collection for Cursor, Claude Code, Codex and other agent tools.
 - [ruler](https://github.com/intellectronica/ruler) ![](https://img.shields.io/github/stars/intellectronica/ruler?style=flat&color=yellow) - Ruler — apply the same rules to all coding agents.
 - [Sunbeam](https://github.com/pomdtr/sunbeam) ![](https://img.shields.io/github/stars/pomdtr/sunbeam?style=flat&color=yellow) - Browse and search prompt libraries and convert them to any format.
+- [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ![](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat&color=yellow) - Plan-first agent skills that verify work with tests and formal checks.
 
 ## AI Assistants
 
