@@ -424,8 +424,8 @@
 - [MOSS](https://github.com/OpenMOSS/MOSS) ![](https://img.shields.io/github/stars/OpenMOSS/MOSS?style=flat&color=yellow) - Open-source tool-augmented разговорная языковая модель от Fudan University.
 - [promptflow](https://github.com/microsoft/promptflow) ![](https://img.shields.io/github/stars/microsoft/promptflow?style=flat&color=yellow) - Создание качественных LLM-приложений: прототип, тест, продакшн.
 - [petals](https://github.com/bigscience-workshop/petals) ![](https://img.shields.io/github/stars/bigscience-workshop/petals?style=flat&color=yellow) - Запуск LLM дома, в стиле BitTorrent.
-- [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) ![](https://img.shields.io/github/stars/OpenRLHF/OpenRLHF?style=flat&color=yellow) - Простой, масштабируемый и быстрый агентный RL-фреймворк на Ray (PPO и DAP).
 - [bifrost](https://github.com/maximhq/bifrost) ![](https://img.shields.io/github/stars/maximhq/bifrost?style=flat&color=yellow) - Самый быстрый enterprise AI-шлюз (50x быстрее LiteLLM).
+- [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) ![](https://img.shields.io/github/stars/OpenRLHF/OpenRLHF?style=flat&color=yellow) - Простой, масштабируемый и быстрый агентный RL-фреймворк на Ray (PPO и DAP).
 - [PowerInfer](https://github.com/Tiiny-AI/PowerInfer) ![](https://img.shields.io/github/stars/Tiiny-AI/PowerInfer?style=flat&color=yellow) - Высокоскоростной сервинг LLM для локального деплоя.
 - [deeplake](https://github.com/activeloopai/deeplake) ![](https://img.shields.io/github/stars/activeloopai/deeplake?style=flat&color=yellow) - AI Data Runtime для агентов.
 - [optimate](https://github.com/nebuly-ai/optimate) ![](https://img.shields.io/github/stars/nebuly-ai/optimate?style=flat&color=yellow) - Коллекция библиотек оптимизации производительности AI-моделей.
