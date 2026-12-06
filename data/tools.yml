@@ -2687,3 +2687,10 @@ tools:
     en: macOS desktop app giving Claude Code and Codex a real browser and iOS Simulator
     ru: Десктоп-приложение macOS с реальным браузером и iOS-симулятором для Claude Code и Codex
     zh: macOS 桌面应用，为 Claude Code 和 Codex 提供真实浏览器和 iOS 模拟器
+- name: IdeaHunter
+  url: https://ideahunter.today/
+  category: docs-research
+  description:
+    en: Market research for validating app and micro-SaaS ideas
+    ru: Исследование рынка для проверки идей приложений и микро-SaaS
+    zh: 面向应用程序和微型 SaaS 创意验证的市场调研工具

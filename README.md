@@ -356,6 +356,7 @@ A list should be a **curation, not a collection**: every entry is hand-picked, h
 - [deep-research](https://github.com/u14app/deep-research) ![](https://img.shields.io/github/stars/u14app/deep-research?style=flat&color=yellow) - Use any LLMs (Large Language Models) for Deep Research.
 - [agentic-ai-prompt-research](https://github.com/Leonxlnx/agentic-ai-prompt-research) ![](https://img.shields.io/github/stars/Leonxlnx/agentic-ai-prompt-research?style=flat&color=yellow) - Research into how agentic AI coding assistants work.
 - [apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp) ![](https://img.shields.io/github/stars/kimsungwhee/apple-docs-mcp?style=flat&color=yellow) - MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC v.
+- [IdeaHunter](https://ideahunter.today/) - Market research for validating app and micro-SaaS ideas.
 
 ## Learning and Resources
 

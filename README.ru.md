@@ -356,6 +356,7 @@
 - [deep-research](https://github.com/u14app/deep-research) ![](https://img.shields.io/github/stars/u14app/deep-research?style=flat&color=yellow) - Глубокие исследования на любых LLM.
 - [agentic-ai-prompt-research](https://github.com/Leonxlnx/agentic-ai-prompt-research) ![](https://img.shields.io/github/stars/Leonxlnx/agentic-ai-prompt-research?style=flat&color=yellow) - Исследование работы агентных AI-ассистентов кодинга.
 - [apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp) ![](https://img.shields.io/github/stars/kimsungwhee/apple-docs-mcp?style=flat&color=yellow) - MCP-сервер документации Apple: iOS/macOS/SwiftUI, видео WWDC.
+- [IdeaHunter](https://ideahunter.today/) - Исследование рынка для проверки идей приложений и микро-SaaS.
 
 ## Обучение и ресурсы
 
