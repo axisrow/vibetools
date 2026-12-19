@@ -165,8 +165,8 @@
 - [Flowise](https://github.com/FlowiseAI/Flowise) ![](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=flat&color=yellow) - Визуальное построение AI-агентов.
 - [JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ![](https://img.shields.io/github/stars/jeecgboot/JeecgBoot?style=flat&color=yellow) - AI low-code платформа: низкий + нулевой код, генерация систем одной фразой.
 - [activepieces](https://github.com/activepieces/activepieces) ![](https://img.shields.io/github/stars/activepieces/activepieces?style=flat&color=yellow) - AI-агенты, MCP и автоматизация воркфлоу (~400 MCP-серверов).
-- [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ![](https://img.shields.io/github/stars/czlonkowski/n8n-mcp?style=flat&color=yellow) - MCP для Claude Desktop/Code/Windsurf/Cursor: строит n8n-воркфлоу.
 - [MaxKB](https://github.com/1Panel-dev/MaxKB) ![](https://img.shields.io/github/stars/1Panel-dev/MaxKB?style=flat&color=yellow) - Open-source платформа для enterprise-агентов.
+- [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) ![](https://img.shields.io/github/stars/czlonkowski/n8n-mcp?style=flat&color=yellow) - MCP для Claude Desktop/Code/Windsurf/Cursor: строит n8n-воркфлоу.
 - [bisheng](https://github.com/dataelement/bisheng) ![](https://img.shields.io/github/stars/dataelement/bisheng?style=flat&color=yellow) - Open LLM DevOps платформа для enterprise AI-приложений.
 - [refly](https://github.com/refly-ai/refly) ![](https://img.shields.io/github/stars/refly-ai/refly?style=flat&color=yellow) - Первый open-source билдер навыков агентов.
 - [pyspur](https://github.com/PySpur-Dev/pyspur) ![](https://img.shields.io/github/stars/PySpur-Dev/pyspur?style=flat&color=yellow) - Визуальная площадка агентных воркфлоу — итерируйте агентов в 10x быстрее.
