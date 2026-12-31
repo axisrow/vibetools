@@ -370,8 +370,8 @@
 - [BMAD-METHOD](https://github.com/bmad-code-org/bmad-method) ![](https://img.shields.io/github/stars/bmad-code-org/bmad-method?style=flat&color=yellow) - Агентная методология и IDE-промпты для полного цикла AI-разработки продукта.
 - [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) ![](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=flat&color=yellow) - Подборка 500 кейсов AI-агентов в разных индустриях.
 - [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) ![](https://img.shields.io/github/stars/e2b-dev/awesome-ai-agents?style=flat&color=yellow) - Кураторский список автономных AI-агентов и агентных фреймворков.
-- [Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) ![](https://img.shields.io/github/stars/HandsOnLLM/Hands-On-Large-Language-Models?style=flat&color=yellow) - Код к книге O'Reilly «Hands-On Large Language Models».
 - [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) ![](https://img.shields.io/github/stars/aishwaryanr/awesome-generative-ai-guide?style=flat&color=yellow) - Единый репо: GenAI-исследования, интервью, ноутбуки.
+- [Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) ![](https://img.shields.io/github/stars/HandsOnLLM/Hands-On-Large-Language-Models?style=flat&color=yellow) - Код к книге O'Reilly «Hands-On Large Language Models».
 - [ai-guide](https://github.com/liyupi/ai-guide) ![](https://img.shields.io/github/stars/liyupi/ai-guide?style=flat&color=yellow) - AI-гид: ресурсы по vibe coding на китайском.
 - [vibe-coding-cn](https://github.com/2025Emma/vibe-coding-cn) ![](https://img.shields.io/github/stars/2025Emma/vibe-coding-cn?style=flat&color=yellow) - Кураторский список ресурсов по vibe coding на китайском.
 - [easy-vibe](https://github.com/datawhalechina/easy-vibe) ![](https://img.shields.io/github/stars/datawhalechina/easy-vibe?style=flat&color=yellow) - Vibe coding 2026 | Your First Modern Coding course beginners to master step by step.
@@ -408,8 +408,8 @@
 - [litellm](https://github.com/BerriAI/litellm) ![](https://img.shields.io/github/stars/BerriAI/litellm?style=flat&color=yellow) - Python SDK и прокси-сервер для 100+ LLM API в формате OpenAI.
 - [llm-app](https://github.com/pathwaycom/llm-app) ![](https://img.shields.io/github/stars/pathwaycom/llm-app?style=flat&color=yellow) - Готовые облачные шаблоны для RAG, AI-пайплайнов и enterprise-поиска.
 - [LocalAI](https://github.com/mudler/LocalAI) ![](https://img.shields.io/github/stars/mudler/LocalAI?style=flat&color=yellow) - Open-source AI-движок для локального запуска.
-- [milvus](https://github.com/milvus-io/milvus) ![](https://img.shields.io/github/stars/milvus-io/milvus?style=flat&color=yellow) - Высокопроизводительная cloud-native векторная БД для масштабного ANN-поиска.
 - [jan](https://github.com/janhq/jan) ![](https://img.shields.io/github/stars/janhq/jan?style=flat&color=yellow) - Open-source аналог ChatGPT, работающий оффлайн на вашем компьютере.
+- [milvus](https://github.com/milvus-io/milvus) ![](https://img.shields.io/github/stars/milvus-io/milvus?style=flat&color=yellow) - Высокопроизводительная cloud-native векторная БД для масштабного ANN-поиска.
 - [ray](https://github.com/ray-project/ray) ![](https://img.shields.io/github/stars/ray-project/ray?style=flat&color=yellow) - Движок AI-вычислений.
 - [langextract](https://github.com/google/langextract) ![](https://img.shields.io/github/stars/google/langextract?style=flat&color=yellow) - Python-библиотека извлечения структуры из текста через LLM.
 - [quivr](https://github.com/QuivrHQ/quivr) ![](https://img.shields.io/github/stars/QuivrHQ/quivr?style=flat&color=yellow) - Opinionated RAG для интеграции GenAI в приложения.
