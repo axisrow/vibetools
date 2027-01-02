@@ -17,7 +17,7 @@
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/50668/monthly",
-        "currentRank": 8,
+        "currentRank": 7,
         "kind": "month",
         "rank": 3,
         "source": "ranking"
@@ -30,7 +30,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/50668",
     "trendshiftId": "50668",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/HKUDS/DeepTutor": {
     "badges": [
@@ -42,13 +42,13 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/17099",
     "trendshiftId": "17099",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/JuliusBrussee/caveman": {
     "badges": [
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/25391/daily",
-        "currentRank": 19,
+        "currentRank": 14,
         "kind": "day",
         "rank": 1,
         "source": "ranking"
@@ -68,14 +68,14 @@
         "source": "ranking"
       },
       {
-        "currentRank": 15,
+        "currentRank": 19,
         "kind": "year",
         "source": "ranking"
       }
     ],
     "pageUrl": "https://trendshift.io/repositories/25391",
     "trendshiftId": "25391",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/Leonxlnx/taste-skill": {
     "badges": [
@@ -88,27 +88,27 @@
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/21681/weekly",
-        "currentRank": 15,
+        "currentRank": 16,
         "kind": "week",
         "rank": 3,
         "source": "ranking"
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/21681/monthly",
-        "currentRank": 13,
+        "currentRank": 16,
         "kind": "month",
         "rank": 12,
         "source": "ranking"
       },
       {
-        "currentRank": 12,
+        "currentRank": 17,
         "kind": "year",
         "source": "ranking"
       }
     ],
     "pageUrl": "https://trendshift.io/repositories/21681",
     "trendshiftId": "21681",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/Mintplex-Labs/anything-llm": {
     "badges": [
@@ -120,13 +120,13 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/2415",
     "trendshiftId": "2415",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/NousResearch/hermes-agent": {
     "badges": [
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/22055/weekly",
-        "currentRank": 15,
+        "currentRank": 20,
         "kind": "week",
         "rank": 1,
         "source": "ranking"
@@ -134,7 +134,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/22055",
     "trendshiftId": "22055",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/OthmanAdi/planning-with-files": {
     "badges": [
@@ -146,7 +146,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/17191",
     "trendshiftId": "17191",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/ZeroLu/awesome-nanobanana-pro": {
     "badges": [
@@ -158,40 +158,54 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/21624",
     "trendshiftId": "21624",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
+  },
+  "https://github.com/addyosmani/agent-skills": {
+    "badges": [
+      {
+        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/25200/daily",
+        "currentRank": 24,
+        "kind": "day",
+        "rank": 2,
+        "source": "ranking"
+      }
+    ],
+    "pageUrl": "https://trendshift.io/repositories/25200",
+    "trendshiftId": "25200",
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/affaan-m/ECC": {
     "badges": [
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/21488/daily",
-        "currentRank": 16,
+        "currentRank": 13,
         "kind": "day",
         "rank": 1,
         "source": "ranking"
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/21488/weekly",
-        "currentRank": 9,
+        "currentRank": 12,
         "kind": "week",
         "rank": 1,
         "source": "ranking"
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/21488/monthly",
-        "currentRank": 11,
+        "currentRank": 10,
         "kind": "month",
         "rank": 1,
         "source": "ranking"
       },
       {
-        "currentRank": 11,
+        "currentRank": 12,
         "kind": "year",
         "source": "ranking"
       }
     ],
     "pageUrl": "https://trendshift.io/repositories/21488",
     "trendshiftId": "21488",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/aishwaryanr/awesome-generative-ai-guide": {
     "badges": [
@@ -203,7 +217,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/7663",
     "trendshiftId": "7663",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/ashishpatel26/500-AI-Agents-Projects": {
     "badges": [
@@ -215,46 +229,27 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/14410",
     "trendshiftId": "14410",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/bytedance/deer-flow": {
     "badges": [
       {
-        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14699/daily",
-        "currentRank": 13,
-        "kind": "day",
-        "rank": 1,
-        "source": "ranking"
-      },
-      {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14699/weekly",
-        "currentRank": 10,
+        "currentRank": 13,
         "kind": "week",
         "rank": 1,
-        "source": "ranking"
-      },
-      {
-        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14699/monthly",
-        "currentRank": 18,
-        "kind": "month",
-        "rank": 10,
-        "source": "ranking"
-      },
-      {
-        "currentRank": 18,
-        "kind": "year",
         "source": "ranking"
       }
     ],
     "pageUrl": "https://trendshift.io/repositories/14699",
     "trendshiftId": "14699",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/coreyhaines31/marketingskills": {
     "badges": [
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/18529/weekly",
-        "currentRank": 12,
+        "currentRank": 14,
         "kind": "week",
         "rank": 8,
         "source": "ranking"
@@ -262,7 +257,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/18529",
     "trendshiftId": "18529",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/esengine/DeepSeek-Reasonix": {
     "badges": [
@@ -274,7 +269,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/27020",
     "trendshiftId": "27020",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/farion1231/cc-switch": {
     "badges": [
@@ -296,7 +291,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/15372",
     "trendshiftId": "15372",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/firecrawl/firecrawl": {
     "badges": [
@@ -309,21 +304,21 @@
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14644/weekly",
-        "currentRank": 6,
+        "currentRank": 25,
         "kind": "week",
         "rank": 7,
         "source": "ranking"
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14644/monthly",
-        "currentRank": 5,
+        "currentRank": 6,
         "kind": "month",
         "rank": 7,
         "source": "ranking"
       },
       {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14644/yearly",
-        "currentRank": 5,
+        "currentRank": 7,
         "kind": "year",
         "rank": 16,
         "source": "ranking"
@@ -331,7 +326,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/14644",
     "trendshiftId": "14644",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/iOfficeAI/AionUi": {
     "badges": [
@@ -353,31 +348,38 @@
         "kind": "week",
         "rank": 7,
         "source": "ranking"
-      },
-      {
-        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/9064/monthly",
-        "currentRank": 22,
-        "kind": "month",
-        "rank": 7,
-        "source": "ranking"
       }
     ],
     "pageUrl": "https://trendshift.io/repositories/9064",
     "trendshiftId": "9064",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/ollama/ollama": {
     "badges": [
       {
+        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/7239/daily",
+        "currentRank": 22,
+        "kind": "day",
+        "rank": 2,
+        "source": "ranking"
+      },
+      {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/7239/weekly",
-        "currentRank": 20,
+        "currentRank": 21,
         "kind": "week",
         "rank": 3,
         "source": "ranking"
       },
       {
+        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/7239/monthly",
+        "currentRank": 24,
+        "kind": "month",
+        "rank": 10,
+        "source": "ranking"
+      },
+      {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/7239/yearly",
-        "currentRank": 23,
+        "currentRank": 24,
         "kind": "year",
         "rank": 1,
         "source": "ranking"
@@ -385,7 +387,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/7239",
     "trendshiftId": "7239",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/rohitg00/agentmemory": {
     "badges": [
@@ -397,7 +399,7 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/25123",
     "trendshiftId": "25123",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/rohitg00/ai-engineering-from-scratch": {
     "badges": [
@@ -419,32 +421,32 @@
     ],
     "pageUrl": "https://trendshift.io/repositories/24667",
     "trendshiftId": "24667",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "https://github.com/sansan0/TrendRadar": {
     "badges": [
       {
-        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14726/daily",
-        "currentRank": 10,
-        "kind": "day",
-        "rank": 1,
-        "source": "ranking"
-      },
-      {
         "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/14726/monthly",
-        "currentRank": 20,
         "kind": "month",
-        "rank": 1,
-        "source": "ranking"
-      },
-      {
-        "currentRank": 22,
-        "kind": "year",
-        "source": "ranking"
+        "source": "readme"
       }
     ],
     "pageUrl": "https://trendshift.io/repositories/14726",
     "trendshiftId": "14726",
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
+  },
+  "https://github.com/unslothai/unsloth": {
+    "badges": [
+      {
+        "badgeUrl": "https://trendshift.io/api/badge/trendshift/repositories/5561/daily",
+        "currentRank": 21,
+        "kind": "day",
+        "rank": 2,
+        "source": "ranking"
+      }
+    ],
+    "pageUrl": "https://trendshift.io/repositories/5561",
+    "trendshiftId": "5561",
+    "updatedAt": "2027-01-02"
   }
 }
